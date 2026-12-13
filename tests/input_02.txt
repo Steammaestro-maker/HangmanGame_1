@@ -1,0 +1,11 @@
+food
+medium
+noodles
+z
+n
+o
+q
+d
+l
+e
+s

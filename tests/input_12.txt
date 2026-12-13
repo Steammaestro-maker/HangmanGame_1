@@ -1,0 +1,5 @@
+countries
+medium
+germany
+g
+e

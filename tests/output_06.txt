@@ -1,0 +1,11 @@
+Category: Food
+Difficulty: EASY (8 lives)
+Secret word length: 4
+Guess "ri": INVALID (Please enter only ONE letter.) | _ _ _ _ | lives: 8/8
+Guess "rice": INVALID (Please enter only ONE letter.) | _ _ _ _ | lives: 8/8
+Guess "r": CORRECT | r _ _ _ | lives: 8/8
+Guess "i": CORRECT | r i _ _ | lives: 8/8
+Guess "c": CORRECT | r i c _ | lives: 8/8
+Guess "e": CORRECT | r i c e | lives: 8/8
+Wrong letters: none
+Result: WIN

@@ -1,0 +1,11 @@
+Category: Technology
+Difficulty: EASY (8 lives)
+Secret word length: 4
+Guess "!": INVALID (Only letters a-z are allowed.) | _ _ _ _ | lives: 8/8
+Guess "7": INVALID (Only letters a-z are allowed.) | _ _ _ _ | lives: 8/8
+Guess "c": CORRECT | c _ _ _ | lives: 8/8
+Guess "o": CORRECT | c o _ _ | lives: 8/8
+Guess "d": CORRECT | c o d _ | lives: 8/8
+Guess "e": CORRECT | c o d e | lives: 8/8
+Wrong letters: none
+Result: WIN

@@ -1,0 +1,12 @@
+Category: Sports
+Difficulty: EASY (8 lives)
+Secret word length: 5
+Guess "r": CORRECT | r _ _ _ _ | lives: 8/8
+Guess "r": INVALID (You already tried that letter.) | r _ _ _ _ | lives: 8/8
+Guess "u": CORRECT | r u _ _ _ | lives: 8/8
+Guess "R": INVALID (You already tried that letter.) | r u _ _ _ | lives: 8/8
+Guess "g": CORRECT | r u g _ _ | lives: 8/8
+Guess "b": CORRECT | r u g b _ | lives: 8/8
+Guess "y": CORRECT | r u g b y | lives: 8/8
+Wrong letters: none
+Result: WIN

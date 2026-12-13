@@ -1,0 +1,7 @@
+Category: Countries
+Difficulty: MEDIUM (6 lives)
+Secret word length: 7
+Guess "g": CORRECT | g _ _ _ _ _ _ | lives: 6/6
+Guess "e": CORRECT | g e _ _ _ _ _ | lives: 6/6
+Wrong letters: none
+Result: INCOMPLETE (input ended before the game finished)

@@ -1,0 +1,10 @@
+Category: Animals
+Difficulty: EASY (8 lives)
+Secret word length: 4
+Guess "": INVALID (Empty input, please type a letter.) | _ _ _ _ | lives: 8/8
+Guess "l": CORRECT | l _ _ _ | lives: 8/8
+Guess "i": CORRECT | l i _ _ | lives: 8/8
+Guess "o": CORRECT | l i o _ | lives: 8/8
+Guess "n": CORRECT | l i o n | lives: 8/8
+Wrong letters: none
+Result: WIN

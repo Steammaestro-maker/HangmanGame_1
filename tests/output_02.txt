@@ -1,0 +1,13 @@
+Category: Food
+Difficulty: MEDIUM (6 lives)
+Secret word length: 7
+Guess "z": WRONG | _ _ _ _ _ _ _ | lives: 5/6
+Guess "n": CORRECT | n _ _ _ _ _ _ | lives: 5/6
+Guess "o": CORRECT | n o o _ _ _ _ | lives: 5/6
+Guess "q": WRONG | n o o _ _ _ _ | lives: 4/6
+Guess "d": CORRECT | n o o d _ _ _ | lives: 4/6
+Guess "l": CORRECT | n o o d l _ _ | lives: 4/6
+Guess "e": CORRECT | n o o d l e _ | lives: 4/6
+Guess "s": CORRECT | n o o d l e s | lives: 4/6
+Wrong letters: z, q
+Result: WIN

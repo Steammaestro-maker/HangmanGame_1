@@ -1,0 +1,9 @@
+Category: Countries
+Difficulty: EASY (8 lives)
+Secret word length: 4
+Guess "P": CORRECT | p _ _ _ | lives: 8/8
+Guess "E": CORRECT | p e _ _ | lives: 8/8
+Guess "R": CORRECT | p e r _ | lives: 8/8
+Guess "U": CORRECT | p e r u | lives: 8/8
+Wrong letters: none
+Result: WIN

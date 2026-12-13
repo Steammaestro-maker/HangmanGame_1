@@ -1,0 +1,9 @@
+Category: Food
+Difficulty: MEDIUM (6 lives)
+Secret word length: 6
+Guess "z": WRONG | _ _ _ _ _ _ | lives: 5/6
+Guess "a": CORRECT | _ a _ a _ a | lives: 5/6
+Guess "n": CORRECT | _ a n a n a | lives: 5/6
+Guess "b": CORRECT | b a n a n a | lives: 5/6
+Wrong letters: z
+Result: WIN

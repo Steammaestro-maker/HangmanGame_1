@@ -1,0 +1,9 @@
+Category: Animals
+Difficulty: EASY (8 lives)
+Secret word length: 4
+Guess "b": CORRECT | b _ _ _ | lives: 8/8
+Guess "e": CORRECT | b e _ _ | lives: 8/8
+Guess "a": CORRECT | b e a _ | lives: 8/8
+Guess "r": CORRECT | b e a r | lives: 8/8
+Wrong letters: none
+Result: WIN

@@ -1,0 +1,9 @@
+Category: Sports
+Difficulty: HARD (4 lives)
+Secret word length: 10
+Guess "z": WRONG | _ _ _ _ _ _ _ _ _ _ | lives: 3/4
+Guess "x": WRONG | _ _ _ _ _ _ _ _ _ _ | lives: 2/4
+Guess "q": WRONG | _ _ _ _ _ _ _ _ _ _ | lives: 1/4
+Guess "j": WRONG | _ _ _ _ _ _ _ _ _ _ | lives: 0/4
+Wrong letters: z, x, q, j
+Result: LOSS (word was "basketball")

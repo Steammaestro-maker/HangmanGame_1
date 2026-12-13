@@ -1,0 +1,10 @@
+animals
+medium
+penguin
+z
+x
+q
+w
+k
+j
+p

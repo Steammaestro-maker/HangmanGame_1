@@ -1,0 +1,17 @@
+Category: Technology
+Difficulty: HARD (4 lives)
+Secret word length: 9
+Guess "z": WRONG | _ _ _ _ _ _ _ _ _ | lives: 3/4
+Guess "x": WRONG | _ _ _ _ _ _ _ _ _ | lives: 2/4
+Guess "q": WRONG | _ _ _ _ _ _ _ _ _ | lives: 1/4
+Guess "a": CORRECT | a _ _ _ _ _ _ _ _ | lives: 1/4
+Guess "l": CORRECT | a l _ _ _ _ _ _ _ | lives: 1/4
+Guess "g": CORRECT | a l g _ _ _ _ _ _ | lives: 1/4
+Guess "o": CORRECT | a l g o _ _ _ _ _ | lives: 1/4
+Guess "r": CORRECT | a l g o r _ _ _ _ | lives: 1/4
+Guess "i": CORRECT | a l g o r i _ _ _ | lives: 1/4
+Guess "t": CORRECT | a l g o r i t _ _ | lives: 1/4
+Guess "h": CORRECT | a l g o r i t h _ | lives: 1/4
+Guess "m": CORRECT | a l g o r i t h m | lives: 1/4
+Wrong letters: z, x, q
+Result: WIN

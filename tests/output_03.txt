@@ -1,0 +1,11 @@
+Category: Animals
+Difficulty: MEDIUM (6 lives)
+Secret word length: 7
+Guess "z": WRONG | _ _ _ _ _ _ _ | lives: 5/6
+Guess "x": WRONG | _ _ _ _ _ _ _ | lives: 4/6
+Guess "q": WRONG | _ _ _ _ _ _ _ | lives: 3/6
+Guess "w": WRONG | _ _ _ _ _ _ _ | lives: 2/6
+Guess "k": WRONG | _ _ _ _ _ _ _ | lives: 1/6
+Guess "j": WRONG | _ _ _ _ _ _ _ | lives: 0/6
+Wrong letters: z, x, q, w, k, j
+Result: LOSS (word was "penguin")

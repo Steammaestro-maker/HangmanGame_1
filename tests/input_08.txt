@@ -1,0 +1,7 @@
+food
+medium
+banana
+z
+a
+n
+b
